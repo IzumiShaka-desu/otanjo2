@@ -83,14 +83,14 @@ $size: 270px;
 .left,
 .back,
 .right {
-	background-color: #000000;
-	border: 2px solid #FF69B4;
+	background-color: #FFFFFF;
+	border: 2px solid #87CEEB;
 	height: 100%;
 	left: 0;
 	position: absolute;
 	top: 0;
 	width: 100%;
-	box-shadow: 0 0 20px rgba(255, 105, 180, 0.6);
+	box-shadow: 0 0 20px rgba(135, 206, 235, 0.6);
 }
 
 .bottom {
@@ -116,8 +116,8 @@ $size: 270px;
 .lid-back,
 .lid-right {
 	&:after {
-		background-color: #FF69B4;
-		box-shadow: 0 0 15px rgba(255, 105, 180, 0.8);
+		background-color: #87CEEB;
+		box-shadow: 0 0 15px rgba(135, 206, 235, 0.8);
 		content: '';
 		height: 100%;
 		left: calc(50% - 10px);
@@ -129,8 +129,8 @@ $size: 270px;
 
 .lid-top {
 	&:before {
-		background-color: #000000;
-		box-shadow: 0 0 15px rgba(255, 105, 180, 0.8);
+		background-color: #FFFFFF;
+		box-shadow: 0 0 15px rgba(135, 206, 235, 0.8);
 		content: '';
 		height: 20px;
 		left: 0;
@@ -200,14 +200,14 @@ $size: 270px;
 .lid-back,
 .lid-right,
 .lid-front {
-	background-color: #000000;
-	border: 2px solid #FF69B4;
+	background-color: #FFFFFF;
+	border: 2px solid #87CEEB;
 	left: -5px;
 	opacity: 1;
 	position: absolute;
 	top: 0;
 	width: $size + 10px;
-	box-shadow: 0 0 20px rgba(255, 105, 180, 0.6);
+	box-shadow: 0 0 20px rgba(135, 206, 235, 0.6);
 }
 
 .lid-top {
@@ -285,45 +285,45 @@ $size: 270px;
 	height: 144px;
 	position: absolute;
 	// line-height: 2;
-	background-color: #FFD700;
+	background-color: #FFFFFF;
 	border-radius: 10px;
 	// position: relative;
 	margin: 50px auto;
 	transform: translateY(-6px);
-	box-shadow: 0 0 30px rgba(255, 215, 0, 0.8);
+	box-shadow: 0 0 30px rgba(135, 206, 235, 0.8);
 }
 
 .cake:before {
 	content: "";
-	background-color: #8B4513;
+	background-color: #87CEEB;
 	width: 250px;
 	height: 15px;
 	position: absolute;
 	top: 75px;
-	box-shadow: 0 30px #8B4513;
+	box-shadow: 0 30px #87CEEB;
 }
 
 .cake:after {
 	content: "";
 	position: absolute;
-	background-color: #FF8C00;
+	background-color: #FFB6C1;
 	width: 250px;
 	height: 40px;
 	top: 0;
 	border-radius: 10px 10px 0 0;
-	box-shadow: inset 0 10px rgba(255, 140, 0, 0.3);
+	box-shadow: inset 0 10px rgba(255, 182, 193, 0.3);
 }
 
 .chocolate {
 	position: absolute;
-	background-color: #8B4513;
+	background-color: #87CEEB;
 	width: 25px;
 	height: 35px;
 	top: 27px;
 	left: 0;
 	z-index: 2;
 	border-radius: 50px;
-	box-shadow: 25px 2px #FFD700, 50px -10px #8B4513, 75px -5px #FFD700, 100px 3px #8B4513, 125px 0 #FFD700, 150px -5px #8B4513, 175px 3px #FFD700, 200px -5px #8B4513, 225px -10px #FFD700;
+	box-shadow: 25px 2px #FFFFFF, 50px -10px #87CEEB, 75px -5px #FFFFFF, 100px 3px #87CEEB, 125px 0 #FFFFFF, 150px -5px #87CEEB, 175px 3px #FFFFFF, 200px -5px #87CEEB, 225px -10px #FFFFFF;
 }
 
 /* Styling for candles */
@@ -548,7 +548,7 @@ Copy code .candle-two {
 	width: 265px;
 	height: 20px;
 	border-radius: 100px;
-	background-color: #212F3C;
+	background-color: #87CEEB;
 	left: -8px;
 	bottom: -10px;
 }
@@ -558,7 +558,7 @@ Copy code .candle-two {
 	position: absolute;
 	width: 100px;
 	height: 30px;
-	background-color: #CACFD2;
+	background-color: #B0E0E6;
 	left: 85px;
 	top: 20px;
 }
@@ -566,13 +566,13 @@ Copy code .candle-two {
 .holder:after {
 	content: "";
 	position: absolute;
-	background-color: #68b0ab;
+	background-color: #FFB6C1;
 	width: 100px;
 	height: 10px;
 	border-radius: 30px 30px 0 0;
 	left: 20px;
 	top: 20px;
-	box-shadow: 125px 0 #68b0ab;
+	box-shadow: 125px 0 #FFB6C1;
 }
 
 .number-two .curve-center {
@@ -685,9 +685,9 @@ Copy code .candle-two {
 
 .mbtn {
 	// make a wish button style
-	background-color: #000000;
-	border: 3px solid #FF69B4;
-	color: #FF69B4;
+	background-color: #FFFFFF;
+	border: 3px solid #87CEEB;
+	color: #87CEEB;
 	padding: 15px 32px;
 	text-align: center;
 	text-decoration: none;
@@ -699,21 +699,21 @@ Copy code .candle-two {
 	position: absolute;
 	left: 45%;
 	bottom: 10px;
-	box-shadow: 0 0 20px rgba(255, 105, 180, 0.6);
+	box-shadow: 0 0 20px rgba(135, 206, 235, 0.6);
 	transition: all 0.3s ease;
 }
 
 .mbtn:hover {
-	background-color: #FF69B4;
-	color: #000000;
-	box-shadow: 0 0 30px rgba(255, 105, 180, 0.8);
+	background-color: #87CEEB;
+	color: #FFFFFF;
+	box-shadow: 0 0 30px rgba(135, 206, 235, 0.8);
 }
 
 .lightbtn {
 	// make a wish button style
-	background-color: #000000;
-	border: 3px solid #FF69B4;
-	color: #FF69B4;
+	background-color: #FFFFFF;
+	border: 3px solid #87CEEB;
+	color: #87CEEB;
 	padding: 15px 32px;
 	text-align: center;
 	text-decoration: none;
@@ -725,14 +725,14 @@ Copy code .candle-two {
 	position: absolute;
 	left: 45%;
 	bottom: 10px;
-	box-shadow: 0 0 20px rgba(255, 105, 180, 0.6);
+	box-shadow: 0 0 20px rgba(135, 206, 235, 0.6);
 	transition: all 0.3s ease;
 }
 
 .lightbtn:hover {
-	background-color: #FF69B4;
-	color: #000000;
-	box-shadow: 0 0 30px rgba(255, 105, 180, 0.8);
+	background-color: #87CEEB;
+	color: #FFFFFF;
+	box-shadow: 0 0 30px rgba(135, 206, 235, 0.8);
 }
 
 .lightbtnc {
@@ -800,16 +800,16 @@ Copy code .candle-two {
 	display: inline-block;
 	width: 100px;
 	height: 125px;
-	background: #000000;
+	background: #FFFFFF;
 	border-radius: 80%;
 	position: relative;
-	box-shadow: inset -10px -10px 0 rgba(255, 105, 180, 0.3);
+	box-shadow: inset -10px -10px 0 rgba(135, 206, 235, 0.3);
 	margin: 20px 30px;
 	transition: transform 0.5s ease;
 	z-index: 10;
 	animation: balloons 4s ease-in-out infinite;
 	transform-origin: bottom center;
-	border: 3px solid #FF69B4;
+	border: 3px solid #87CEEB;
 }
 
 .baloon-container {
@@ -891,53 +891,53 @@ Copy code .candle-two {
 }
 
 .balloon:nth-child(2) {
-	background: #FF69B4;
+	background: #FFB6C1;
 	animation-duration: 3.5s;
-	border-color: #FF1493;
+	border-color: #FFC0CB;
 }
 
 .balloon:nth-child(2):before {
-	color: #FF69B4;
+	color: #FFB6C1;
 }
 
 .balloon:nth-child(3) {
-	background: #FFD700;
+	background: #87CEEB;
 	animation-duration: 3s;
-	border-color: #FFA500;
+	border-color: #B0E0E6;
 }
 
 .balloon:nth-child(3):before {
-	color: #FFD700;
+	color: #87CEEB;
 }
 
 .balloon:nth-child(4) {
-	background: #FF69B4;
+	background: #FFB6C1;
 	animation-duration: 4.5s;
-	border-color: #FF1493;
+	border-color: #FFC0CB;
 }
 
 .balloon:nth-child(4):before {
-	color: #FF69B4;
+	color: #FFB6C1;
 }
 
 .balloon:nth-child(5) {
-	background: #FFD700;
+	background: #87CEEB;
 	animation-duration: 5s;
-	border-color: #FFA500;
+	border-color: #B0E0E6;
 }
 
 .balloon:nth-child(5):before {
-	color: #FFD700;
+	color: #87CEEB;
 }
 
 .balloon:nth-child(6) {
-	background: #FF69B4;
+	background: #FFB6C1;
 	animation-duration: 4.2s;
-	border-color: #FF1493;
+	border-color: #FFC0CB;
 }
 
 .balloon:nth-child(6):before {
-	color: #FF69B4;
+	color: #FFB6C1;
 }
 
 .fromtag {
@@ -947,15 +947,15 @@ Copy code .candle-two {
 }
 
 .letter {
-	background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
-	box-shadow: 0 0 20px rgba(255, 105, 180, 0.8), 0 0 300px 25px rgba(255, 215, 0, 0.7) inset;
+	background: linear-gradient(135deg, #F0F8FF 0%, #E6F3FF 100%);
+	box-shadow: 0 0 20px rgba(135, 206, 235, 0.8), 0 0 300px 25px rgba(240, 248, 255, 0.7) inset;
 	width: 350px;
 	height: 600px;
 	margin: 1.5% 50% auto;
 	left: -225px;
 	padding: 24px;
 	position: relative;
-	border: 3px solid #000000;
+	border: 3px solid #87CEEB;
 	border-radius: 15px;
 }
 
@@ -1005,8 +1005,8 @@ Copy code .candle-two {
 .letter:before,
 .letter:after {
 	content: "";
-	background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
-	box-shadow: 0 0 15px rgba(255, 105, 180, 0.6), inset 0 0 300px rgba(255, 215, 0, 0.7);
+	background: linear-gradient(135deg, #F0F8FF 0%, #E6F3FF 100%);
+	box-shadow: 0 0 15px rgba(135, 206, 235, 0.6), inset 0 0 300px rgba(240, 248, 255, 0.7);
 	height: 100%;
 	width: 100%;
 	position: absolute;
@@ -1043,7 +1043,7 @@ Copy code .candle-two {
 
 .letter:hover:after {
 	transform: rotate(0deg);
-	border: solid rgba(255, 105, 180, 0.6);
+	border: solid rgba(135, 206, 235, 0.6);
 	border-width: 0px 0px 0px 1px;
 	right: 3px;
 	top: -3px;
@@ -1103,45 +1103,194 @@ Copy code .candle-two {
 	}
 }
 
-/* Kuromi-style bow styles */
-.kuromiBow {
+/* Cinnamoroll cloud decorations */
+.cloud {
 	position: absolute;
-	top: -40px;
-	left: 20px;
+	background: #FFFFFF;
+	border-radius: 50px;
+	box-shadow: 0 0 20px rgba(135, 206, 235, 0.4);
+	z-index: 3;
+	animation: cloudFloat 4s ease-in-out infinite;
+}
+
+.cloud:before {
+	content: '';
+	position: absolute;
+	background: #FFFFFF;
+	border-radius: 50px;
+}
+
+.cloud:after {
+	content: '';
+	position: absolute;
+	background: #FFFFFF;
+	border-radius: 50px;
+}
+
+.cloud1 {
 	width: 60px;
-	height: 40px;
-	z-index: 5;
+	height: 20px;
+	top: 20px;
+	left: 10px;
+	animation-delay: 0s;
 }
 
-.bowLeft,
-.bowRight {
-	position: absolute;
+.cloud1:before {
+	width: 30px;
+	height: 30px;
+	top: -15px;
+	left: 10px;
+}
+
+.cloud1:after {
 	width: 25px;
-	height: 35px;
-	background: #000000;
-	border: 2px solid #FF69B4;
+	height: 25px;
+	top: -10px;
+	right: 10px;
+}
+
+.cloud2 {
+	width: 50px;
+	height: 18px;
+	top: 60px;
+	right: 15px;
+	animation-delay: 1s;
+}
+
+.cloud2:before {
+	width: 25px;
+	height: 25px;
+	top: -12px;
+	left: 8px;
+}
+
+.cloud2:after {
+	width: 20px;
+	height: 20px;
+	top: -8px;
+	right: 8px;
+}
+
+.cloud3 {
+	width: 40px;
+	height: 15px;
+	top: 100px;
+	left: 30px;
+	animation-delay: 2s;
+}
+
+.cloud3:before {
+	width: 20px;
+	height: 20px;
+	top: -10px;
+	left: 5px;
+}
+
+.cloud3:after {
+	width: 18px;
+	height: 18px;
+	top: -6px;
+	right: 5px;
+}
+
+@keyframes cloudFloat {
+
+	0%,
+	100% {
+		transform: translateY(0px) translateX(0px);
+	}
+
+	25% {
+		transform: translateY(-5px) translateX(2px);
+	}
+
+	50% {
+		transform: translateY(-8px) translateX(0px);
+	}
+
+	75% {
+		transform: translateY(-3px) translateX(-2px);
+	}
+}
+
+/* Cinnamoroll-style ears decoration */
+.cinnamorollEars {
+	position: absolute;
+	top: -50px;
+	left: 20px;
+	width: 80px;
+	height: 60px;
+	z-index: 5;
+	animation: earFloat 3s ease-in-out infinite;
+}
+
+.earLeft,
+.earRight {
+	position: absolute;
+	width: 30px;
+	height: 45px;
+	background: #FFFFFF;
+	border: 2px solid #87CEEB;
 	border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
-	box-shadow: 0 0 15px rgba(255, 105, 180, 0.6);
+	box-shadow: 0 0 15px rgba(135, 206, 235, 0.6);
 }
 
-.bowLeft {
+.earLeft {
 	left: 0;
-	transform: rotate(-15deg);
+	transform: rotate(-20deg);
+	animation: earWiggleLeft 2s ease-in-out infinite;
 }
 
-.bowRight {
+.earRight {
 	right: 0;
-	transform: rotate(15deg);
+	transform: rotate(20deg);
+	animation: earWiggleRight 2s ease-in-out infinite;
 }
 
-.bowCenter {
+.earCenter {
 	position: absolute;
 	top: 50%;
 	left: 50%;
 	transform: translate(-50%, -50%);
-	width: 12px;
-	height: 12px;
-	background: #FF69B4;
+	width: 15px;
+	height: 15px;
+	background: #FFB6C1;
 	border-radius: 50%;
-	box-shadow: 0 0 10px rgba(255, 105, 180, 0.8);
+	box-shadow: 0 0 10px rgba(255, 182, 193, 0.8);
+}
+
+@keyframes earFloat {
+
+	0%,
+	100% {
+		transform: translateY(0px);
+	}
+
+	50% {
+		transform: translateY(-8px);
+	}
+}
+
+@keyframes earWiggleLeft {
+
+	0%,
+	100% {
+		transform: rotate(-20deg);
+	}
+
+	50% {
+		transform: rotate(-15deg);
+	}
+}
+
+@keyframes earWiggleRight {
+
+	0%,
+	100% {
+		transform: rotate(20deg);
+	}
+
+	50% {
+		transform: rotate(15deg);
+	}
 }
