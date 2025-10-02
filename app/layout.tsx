@@ -5,7 +5,7 @@ import "./globals.css";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Cinnamoroll Birthday Surprise",
+  title: "Cinnamoroll Birthday Surprise for Rani ",
   description: "A sweet birthday gift with Cinnamoroll theme",
 };
 
