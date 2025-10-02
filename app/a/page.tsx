@@ -171,6 +171,7 @@ function Home2() {
                     <div className={styles.cake}>
                         <div className={styles.chocolate}></div>
                         <div className={styles["holder"]}></div>
+
                         <div className={styles["number-two"]}>
                             {/* <div className={styles["horizontal top"]}></div> */}
                             <div className={styles["curve-top"]}></div>
@@ -184,6 +185,7 @@ function Home2() {
                             <div className={styles.ntstick}></div>
 
                         </div>
+
                         <div className={styles.candle}>
                             <div className={wished ? styles.flamed : styles.flame}></div>
                             <div className={styles["top-line"]}></div>
@@ -192,40 +194,39 @@ function Home2() {
                         </div>
 
                         {/* Cinnamoroll cloud decoration */}
-                        <div className={styles.sunflower}>
-                            {/* SVG Cinnamoroll Cloud */}
-                            <svg width="80" height="80" viewBox="0 0 80 80" className={styles.sunflowerSvg}>
-                                {/* Cloud shape */}
-                                <g className={styles.petals}>
-                                    <ellipse cx="40" cy="40" rx="35" ry="20" fill="#FFFFFF" stroke="#87CEEB" strokeWidth="2" />
-                                    <ellipse cx="25" cy="35" rx="15" ry="12" fill="#FFFFFF" stroke="#87CEEB" strokeWidth="1" />
-                                    <ellipse cx="55" cy="35" rx="15" ry="12" fill="#FFFFFF" stroke="#87CEEB" strokeWidth="1" />
-                                    <ellipse cx="40" cy="25" rx="20" ry="15" fill="#FFFFFF" stroke="#87CEEB" strokeWidth="1" />
-                                </g>
-                                {/* Cinnamoroll face */}
-                                <circle cx="40" cy="40" r="8" fill="#FFB6C1" stroke="#FFC0CB" strokeWidth="1" />
-                                <circle cx="37" cy="38" r="1.5" fill="#87CEEB" />
-                                <circle cx="43" cy="38" r="1.5" fill="#87CEEB" />
-                                <path d="M37 44 Q40 47 43 44" stroke="#87CEEB" strokeWidth="1.5" fill="none" />
-                            </svg>
-                        </div>
+                        {/* <div className={styles.sunflower}> */}
+                        {/* SVG Cinnamoroll Cloud */}
+                        {/* <svg width="80" height="80" viewBox="0 0 80 80" className={styles.sunflowerSvg}> */}
+                        {/* Cloud shape */}
+                        {/* <g className={styles.petals}> */}
+                        {/* <ellipse cx="40" cy="40" rx="35" ry="20" fill="#FFFFFF" stroke="#87CEEB" strokeWidth="2" /> */}
+                        {/* <ellipse cx="25" cy="35" rx="15" ry="12" fill="#FFFFFF" stroke="#87CEEB" strokeWidth="1" /> */}
+                        {/* <ellipse cx="55" cy="35" rx="15" ry="12" fill="#FFFFFF" stroke="#87CEEB" strokeWidth="1" /> */}
+                        {/* <ellipse cx="40" cy="25" rx="20" ry="15" fill="#FFFFFF" stroke="#87CEEB" strokeWidth="1" /> */}
+                        {/* </g> */}
+                        {/* Cinnamoroll face */}
+                        {/* <circle cx="40" cy="40" r="8" fill="#FFB6C1" stroke="#FFC0CB" strokeWidth="1" /> */}
+                        {/* <circle cx="37" cy="38" r="1.5" fill="#87CEEB" /> */}
+                        {/* <circle cx="43" cy="38" r="1.5" fill="#87CEEB" /> */}
+                        {/* <path d="M37 44 Q40 47 43 44" stroke="#87CEEB" strokeWidth="1.5" fill="none" /> */}
+                        {/* </svg> */}
+                        {/* </div> */}
 
                         {/* Cinnamoroll-style ears decoration */}
-                        <div className={styles.cinnamorollEars}>
+                        {/* <div className={styles.cinnamorollEars}>
                             <div className={styles.earLeft}></div>
                             <div className={styles.earRight}></div>
                             <div className={styles.earCenter}></div>
-                        </div>
+                        </div> */}
 
-                        {/* Cinnamoroll cloud decorations */}
+                        {/* Cinnamoroll cloud decorations around HAPPY BIRTHDAY */}
                         <div className={`${styles.cloud} ${styles.cloud1}`}></div>
                         <div className={`${styles.cloud} ${styles.cloud2}`}></div>
                         <div className={`${styles.cloud} ${styles.cloud3}`}></div>
+                        <div className={`${styles.cloud} ${styles.cloud4}`}></div>
+                        <div className={`${styles.cloud} ${styles.cloud5}`}></div>
 
-                        {/* </div> */}
-                        {/* <b>Gift:</b> Personalized Bathrobes <br />
-                    <b>To:</b> Sora Miriam <br />
-                    <b>From:</b> Chani and Shani */}
+
                     </div>
 
                     <div className={isPresentOpen ? styles["rotate-container-ds"] : styles["rotate-container"]}>
@@ -248,26 +249,31 @@ function Home2() {
                 <div className={isPresentOpen ? styles.banner : `${styles.banner} ${styles.out}`}>
                     <Image width={300} height={100} src={'https://raw.githubusercontent.com/IzumiShaka-desu/otanjo/main/public/happy.png'} alt={'banner'} />
                 </div>
+                {isPresentOpen && (
+                    <div className={styles.flyingCinnamoroll}>
+                        <img
+                            width={120}
+                            height={120}
+                            src={'/flying-cinnamonroll.gif'}
+                            alt={'Flying Cinnamoroll'}
+                            style={{ display: 'block' }}
+                        />
+                    </div>
+                )}
                 <div className={isPresentOpen ? styles["baloon-container"] : `${styles["baloon-container"]} ${styles["ballt"]}`}>
                     <div className={styles.balloon}>
-                    </div>
-                    <div className={styles.balloon}>
-                        <div className={styles.textball}>V</div>
-                    </div>
-                    <div className={styles.balloon}>
-                        <div className={styles.textball}>I</div>
                     </div>
                     <div className={styles.balloon}>
                         <div className={styles.textball}>R</div>
                     </div>
                     <div className={styles.balloon}>
-                        <div className={styles.textball}>E</div>
+                        <div className={styles.textball}>A</div>
                     </div>
                     <div className={styles.balloon}>
                         <div className={styles.textball}>N</div>
                     </div>
                     <div className={styles.balloon}>
-                        <div className={styles.textball}>N</div>
+                        <div className={styles.textball}>I</div>
                     </div>
                     <div className={styles.balloon}>
                     </div>
@@ -294,12 +300,11 @@ function Home2() {
                         <p>Another year has floated by like a gentle cloud</p>
                         <p>in the sky blue sky</p>
                         <p>Do you know? Today is just special, so special to you ✨</p>
-                        <p>May this lovely day bring happiness and all your wishes, hopes be granted soon, also all the trauma you have disappear.</p>
-                        <p>You're one of the best friends I could ask for, and I'm always here for you! 💙</p>
-                        <p>Thanks for being such an amazing person and making my life brighter with your friendship.</p>
-                        <p>Happy birthday virenn! ☁️✨ Wish you all the best</p>
+                        <p>May this lovely day bring happiness and all your wishes, hopes be granted soon, also all the difficulties you have disappear.</p>
+                        <p>You're one of the best friends I could ask for, and I watch you grow brighter day by day, Thanks for being such an amazing person.</p>
+                        <p>Happy birthday RANI!☁️✨ Wish you all the best, Semangat Selesain Study-nyaaa</p>
                         <h3 className={styles.fromtag}>from</h3>
-                        <h3 className={styles.fromtag}>[Saka]</h3>
+                        <h3 className={styles.fromtag}>[SSS]</h3>
 
                     </div>
                     {/* close button */}
